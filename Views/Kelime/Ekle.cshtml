@@ -1,0 +1,34 @@
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-6 col-md-8">
+            <div class="card border-0 shadow-lg" style="border-radius: 1rem; background: #ffffff;">
+                <div class="card-header bg-success text-white text-center py-4" style="border-radius: 1rem 1rem 0 0;">
+                    <h3 class="mb-0 fw-bold">✨ Yeni Kelime Ekle</h3>
+                </div>
+                <div class="card-body p-4">
+                    <form action="/Kelime/Ekle" method="post">
+                        <div class="mb-3">
+                            <label for="Metin" class="form-label fw-bold text-secondary">Kelime</label>
+                            <input type="text" name="Metin" id="Metin" class="form-control form-control-lg border-2" placeholder="Örn: Merhamet" required />
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="Anlam" class="form-label fw-bold text-secondary">Anlamı</label>
+                            <textarea name="Anlam" id="Anlam" class="form-control border-2" rows="3" placeholder="Kelimenin tanımını giriniz..." required></textarea>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="Cumle" class="form-label fw-bold text-secondary">Örnek Cümle</label>
+                            <textarea name="Cumle" id="Cumle" class="form-control border-2" rows="3" placeholder="Bir cümle içinde kullanın..."></textarea>
+                        </div>
+
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-success btn-lg shadow">Sözlüğe Ekle</button>
+                            <a href="/Kelime/Index" class="btn btn-outline-secondary">İptal ve Dön</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
