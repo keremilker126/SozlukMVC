@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SozlukMVC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7c178e5dbc85ce5394218c3b0b6d28e11b289b1a")]
 [assembly: System.Reflection.AssemblyProductAttribute("SozlukMVC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SozlukMVC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
