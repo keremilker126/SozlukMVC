@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "/home/ogrenci/SozlukMVC/SozlukMVC.csproj": {}
+    "C:\\Users\\kerem\\Desktop\\SozlukMVC\\SozlukMVC.csproj": {}
   },
   "projects": {
-    "/home/ogrenci/SozlukMVC/SozlukMVC.csproj": {
+    "C:\\Users\\kerem\\Desktop\\SozlukMVC\\SozlukMVC.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/ogrenci/SozlukMVC/SozlukMVC.csproj",
+        "projectUniqueName": "C:\\Users\\kerem\\Desktop\\SozlukMVC\\SozlukMVC.csproj",
         "projectName": "SozlukMVC",
-        "projectPath": "/home/ogrenci/SozlukMVC/SozlukMVC.csproj",
-        "packagesPath": "/home/ogrenci/.nuget/packages/",
-        "outputPath": "/home/ogrenci/SozlukMVC/obj/",
+        "projectPath": "C:\\Users\\kerem\\Desktop\\SozlukMVC\\SozlukMVC.csproj",
+        "packagesPath": "C:\\Users\\kerem\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\kerem\\Desktop\\SozlukMVC\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/ogrenci/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\kerem\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -38,7 +38,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.200"
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net10.0": {
@@ -46,23 +46,23 @@
           "dependencies": {
             "Microsoft.EntityFrameworkCore": {
               "target": "Package",
-              "version": "[10.0.5, )"
+              "version": "[10.0.3, )"
             },
             "Microsoft.EntityFrameworkCore.Design": {
               "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
               "suppressParent": "All",
               "target": "Package",
-              "version": "[10.0.5, )"
+              "version": "[10.0.3, )"
             },
             "Microsoft.EntityFrameworkCore.Sqlite": {
               "target": "Package",
-              "version": "[10.0.5, )"
+              "version": "[10.0.3, )"
             },
             "Microsoft.EntityFrameworkCore.Tools": {
               "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
               "suppressParent": "All",
               "target": "Package",
-              "version": "[10.0.5, )"
+              "version": "[10.0.3, )"
             }
           },
           "imports": [
@@ -84,7 +84,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/10.0.201/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.103/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
